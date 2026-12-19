@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You are beautiful.</title>
+  <meta name="description" content="You are beautiful.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="You are beautiful.">
+  <meta property="og:description" content="That's it. That's the whole site.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://youarebeautiful.org/">
+  <meta name="theme-color" content="#fffaf3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23e8647a'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #fffaf3;
+      --ink: #2b2522;
+      --accent: #e8647a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1d1a19; --ink: #f6efe8; --accent: #f08a9c; }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", "Iowan Old Style", "Palatino Linotype", serif;
+      -webkit-font-smoothing: antialiased;
+      padding: 6vmin;
+      text-align: center;
+    }
+    main { max-width: 22ch; }
+    h1 {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(2.6rem, 11vw, 8rem);
+      line-height: 1.02;
+      letter-spacing: -0.01em;
+    }
+    h1 em { font-style: normal; color: var(--accent); }
+    p {
+      margin: 1.4em 0 0;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      opacity: 0.72;
+    }
+    footer {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 0; right: 0;
+      font-size: 0.85rem;
+      opacity: 0.45;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>You are <em>beautiful.</em></h1>
+    <p>That's it. That's the whole site.<br>Pass it on.</p>
+  </main>
+  <footer>youarebeautiful.org</footer>
+</body>
+</html>
